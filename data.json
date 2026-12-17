@@ -1,6 +1,6 @@
 {
  "current": "2026-27",
- "updatedAt": "2026-12-17T00:05:16+00:00",
+ "updatedAt": "2026-12-17T05:52:40+00:00",
  "avatars": {
   "Sac": "sac.jpg",
   "Richard": "richard2.jpg",
@@ -702,7 +702,7 @@
       "w": 8,
       "l": 12,
       "expW": 8.1,
-      "avgFinish": 12.26,
+      "avgFinish": 12.25,
       "top4": 0.007,
       "first": 0.0,
       "dist": [
