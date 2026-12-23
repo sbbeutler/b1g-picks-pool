@@ -1,6 +1,6 @@
 {
  "current": "2026-27",
- "updatedAt": "2026-12-20T08:11:07+00:00",
+ "updatedAt": "2026-12-23T02:20:50+00:00",
  "avatars": {
   "Sac": "sac.jpg",
   "Richard": "richard2.jpg",
@@ -292,7 +292,7 @@
    "gamesTotal": 180,
    "projections": {
     "source": "Bart Torvik T-Rank ratings, 5,000 simulations of the 162 remaining games",
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-23",
     "teams": [
      {
       "team": "Illinois",
@@ -361,13 +361,13 @@
       "w": 14,
       "l": 6,
       "expW": 14.1,
-      "avgFinish": 4.04,
+      "avgFinish": 4.03,
       "top4": 0.667,
       "first": 0.043,
       "dist": [
        0.043,
        0.203,
-       0.233,
+       0.234,
        0.187,
        0.129,
        0.082,
@@ -462,7 +462,7 @@
        0.058,
        0.105,
        0.137,
-       0.157,
+       0.158,
        0.149,
        0.122,
        0.092,
